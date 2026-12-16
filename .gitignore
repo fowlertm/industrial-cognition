@@ -1,0 +1,11 @@
+# --- Copyright and raw material ---
+# Raw dictation (the condensed version is in each note)
+*.raw.md
+# Lecture transcripts (copyrighted)
+*.transcript.md
+# Paper PDFs (copyrighted; notes cite them instead)
+*.pdf
+
+# --- System files ---
+.DS_Store
+.obsidian/
